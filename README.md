@@ -1,0 +1,2 @@
+# github-copilot-sdk-samples
+https://github.blog/changelog/2026-01-14-copilot-sdk-in-technical-preview/
